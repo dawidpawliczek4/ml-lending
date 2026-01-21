@@ -1,0 +1,42 @@
+1. Na jakich danych Państwo pracują i jaki jest cel projektu?
+
+Korzystam ze zbioru Lending Club 2007-2018. To jeden z największych publiczncyh zbiorów finansowych, zawierający ponad 2mln wierszy i ponad 150 kolumn
+
+Cel projektu to klasyfikacja, czy dany klient spłaci pożyczkę czy nie.
+Zmienna celu: loan_status
+Problem zdefiniowany jako klasyfikacja binarna:
+- klasa 1 - Fully Paid (spłacona pożyczka)
+- klasa 0 - Charged Off (nie spłacona pożyczka)
+Usunąłem statusy pośrednie (np. Current) i aktualnie ma 1.3 mln wierszy
+
+
+2. Na jakie pytania / hipotezy ma odpowiedzieć przeprowadzana analiza danych?
+
+- Hipoteza 1: Czy model trenowany na danych historycznych poradzi sobie z nowymi klientami?
+    Wniosek z EDA: charakterystyka rynku zmienia się w czasie
+
+- Hipoteza 2: Czy proste cechy wystarczą do skutecznej klasyfikacji?
+    Wniosek z EDA: wiele cech jest silnie skorelowanych, co może sugerować możliwość redukcji wymiarowości
+
+- Hipoteza 3: Czy modele oparte na drzewach decyzyjnych przewyższają modele liniowe?
+    Wniosek z EDA: dane wykazują nieliniowe zależności
+
+
+3. Jaki jest plan realizacji całości projektu?
+
+Etap 1. EDA - zrozumienie danych, analiza braków danych, wizualizacje
+Etap 2. Usnięcie data leakage
+Etap 3. Przygotowanie danych - imputacja braków, encoding
+Etap 4. Benchmark modeli - testowanie szerokiego wachlarzu algorytmów ML
+Etap 5. Zaawansowany Feature engineering
+Etap 6. Optymalizacja hiperparametrów - Optuna
+Etap 7. Interpretacja biznesowa - XAI, Symulacja zysków
+
+
+4. Co udało się już zrealizować i jakie wyniki Państwo uzyskali?
+
+Etap 1 - EDA - zakończony. Wykryto kilka interesujących wzorców i potencjalnych problemów z danymi.
+Etap 2 - Usunięcie data leakage - zakończony. Usunięto cechy, które mogłyby prowadzić do przecieku informacji.
+Etap 3 - Przygotowanie danych - zakończony. Dane są gotowe do trenowania podstawowych modeli.
+Etap 4 - Benchmark modeli - w trakcie. Przetestowano kilka modeli.
+
